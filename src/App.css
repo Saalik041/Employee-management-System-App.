@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+*{
+    background: #000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration-color: antiquewhite;
+}
